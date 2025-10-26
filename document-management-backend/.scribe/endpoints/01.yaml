@@ -1,0 +1,46 @@
+name: 'Document Management'
+description: ''
+endpoints:
+  -
+    httpMethods:
+      - GET
+    uri: api/documents
+    metadata:
+      groupName: 'Document Management'
+      groupDescription: ''
+      subgroup: ''
+      subgroupDescription: ''
+      title: 'List all documents.'
+      description: 'This endpoint retrieves all documents along with their categories and users.'
+      authenticated: false
+      custom: []
+    headers:
+      Content-Type: application/json
+      Accept: application/json
+    urlParameters: []
+    cleanUrlParameters: []
+    queryParameters: []
+    cleanQueryParameters: []
+    bodyParameters: []
+    cleanBodyParameters: []
+    fileParameters: []
+    responses:
+      -
+        status: 200
+        content: |-
+          {
+            "id": 1,
+            "title": "Sample Document",
+            "category_id": 1,
+            "file_path": "documents/sample.pdf",
+            "user_id": 1
+          }
+        headers: []
+        description: ''
+        custom: []
+    responseFields: []
+    auth: []
+    controller: null
+    method: null
+    route: null
+    custom: []
